@@ -2,9 +2,9 @@
 
 ## Command line 
 
-| Command | Purpose                    | Command Windows |
-|---------|----------------------------|-----------------|
-|cd       | Change directory           |                 |
+| Command | Purpose                    | Windows |
+|---------|----------------------------|---------|
+|cd       | Change directory           |         |
 
 
 ## git
