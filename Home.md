@@ -1,32 +1,9 @@
 # GIS Analyses using Free and Open Source Software - WIKI
 
-![1](https://a.fsdn.com/con/app/proj/osgeo-live/screenshots/Osgeolive_wordle.png/max/max/1)
+1. [FOSS Desktop GIS Projects](./FOSS-Desktop-GIS-Projects)
 
-## FOSS Desktop GIS projects
+2. [Cheat Sheets](./Cheat-Sheets)
 
-This is an overview of the four Desktop GIS projects of the OSGeo organization: 
-
-|Project  | Homepage   | Documentation  | Source Code  | # Contributors   | # Users  |
-|---------|------------|----------------|--------------|------------------|----------|
-|QGIS     |            |                |              |                  |          |        
-|GRASS GIS|            |                |              |                  |          |        
-|SAGA GIS |            |                |              |                  |          |        
-|gvSIG    |            |                |              |                  |          |     
-
-
-#### Specialties
-
-
-##### QGIS
-
-
-##### GRASS GIS
-
-
-##### SAGA GIS
-
-
-##### gvSIG
 
 
 
