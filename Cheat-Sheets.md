@@ -5,7 +5,7 @@
 | Command | Purpose                    | Windows |
 |---------|----------------------------|---------|
 |cd       | Change directory           |         |
-|ls       |
+|pwd.     |
 
 ## git
 
