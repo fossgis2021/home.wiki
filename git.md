@@ -71,7 +71,6 @@ $ git log
 <center><img src="img/git_push_pull_s.svg" width=500 ></center>
 
 
-
 ###Connecting a local repository to a central repository
 
 **Option 1:** Clone the repository to your computer:
@@ -86,6 +85,38 @@ $ git clone https://github.com/geoscripting/preparatory-assignment-hettner
 $ git init
 $ git remote add origin https://github.com/hettner/my_empty_repo.git
 ```
+
+## Practical: git clone and add/commit/push 
+
+Below you find two videos showing you how to clone a repository and how to create and push commits to GitHub. Note that the files and the URLs in the video will be different from yours. I've added the commands that you should use according to the first assignment above the videos. In the video the Git Bash is used instead of the normal Windows command prompt. 
+
+In order to use git you need to have a **GitHub Account** and **git must be installed** on your computer.
+
+### 1. Cloning the repository to your computer
+
+In order to work on the files in the repository and to add new ones, you need to clone the repository to your computer using the following command.
+
+**Note:** Replace the user name _hettner_ with your GitHub user name.
+
+```
+$ git clone https://github.com/hettner/A1_TopographicWetnessIndex
+```
+
+<p align="center"><iframe width="600" height="300" src="https://www.youtube.com/embed/yfFbOUnbE1Y" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+
+
+### 2. Synchronizing your changes with GitHub
+
+When you create or edit files, you can track these changes and synchronise them with the remote repository on GitHub using the following git commands.
+
+```
+  $ git add answer_question_1.txt
+  $ git commit -m "added answer_question_1.txt"
+  $ git push origin master
+```
+
+<p align="center"><iframe width="600" height="300" src="https://www.youtube.com/embed/kVCLIPHfPDo" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+
 
 
 ## Resources
