@@ -7,7 +7,7 @@ The command line (also called command-line interface, command prompt, shell), is
 The general syntax of any command in the command line is: **command + [optional parameters] + [optional flags]**
 
 * **Command:** Name of the command, e.g. cd, git add
-* **Parameter:** Specify the command, e.g. `cd Desktop` _Desktop_ ist the parameter specifies in which directory ot move
+* **Parameter:** Specifies the command, e.g. `cd Desktop` _Desktop_ specifies in which directory to move to
 * **Flag:** Optional boolean parameter, e.g. `ls -l` or `dir /b` 
 
 **Note:** The commands, parameters and flags are always separated by whitespaces.
