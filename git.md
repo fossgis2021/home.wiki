@@ -13,22 +13,18 @@ git is a Version Control System
 git tracks file changes through *commits*
 ====================================================
 
-
-|---------------------------------|-------------------------------------|
-| .. image:: img/git_tracking.svg |.. image:: img/git_commits_small.svg |
-|---------------------------------|-------------------------------------|
+<center>
+ <img src="img/git_tracking.svg" width=350> <img src="img/git_commits_small.svg" width=150> 
+</center>
 
 *git status* shows the current state of the repository
 ======================================================
 
-.. code::
-
+```
   $ git status
+```
 
-.. figure:: img/git_status_1.png
-  :width: 800
-  :align: center
-  :alt: git_status_1
+<center><img src="img/git_status_1.png" width=500 ></center>
 
 
 A *commit* records file changes within the *repository*
@@ -37,75 +33,67 @@ A *commit* records file changes within the *repository*
 
 Adding files to the staging area, which will be included in the next commit.
 
-.. code::
+```
+$ git add ham.py
+$ git add spam.txt
+```
 
-  $ git add ham.py
-  $ git add spam.txt
+<center><img src="img/git_status_2.png" width=500 ></center>
 
-.. image:: img/git_status_2.png
-  :width: 800
-  :align: center
-  :alt: git_status_2
 
 Creating the commit containing the files in the staging area:
 
-.. code::
-
-  $ git commit -m "edited ham.py, created spam.txt"
-
+```
+$ git commit -m "edited ham.py, created spam.txt"
+```
 
 git needs to know who is creating the commit
 ======================================================
 
 Registering your user name and email:
 
-::
+```
+$ git config --global user.name "Alfred Hettner"
+$ git config --global user.email "hettner.alfred@gmail.com"
+```
 
-  $ git config --global user.name "Alfred Hettner"
-  $ git config --global user.email "hettner.alfred@gmail.com"
-
-*Note:* This has to be done only once. It does not have to be your GitHub user name or email.
+**Note:** This has to be done only once. It does not have to be your GitHub user name or email.
 
 
 *git log* shows all commits of this repository
 ==================================================
 
-.. code::
+```
+$ git log
+```
 
-  $ git log
+<center><img src="img/git_log.png" width=500 ></center>
 
-
-.. image:: img/git_log.png
-  :width: 800
-  :align: center
-  :alt: git_log
-
-*Note:* You can exit the log by typing "q", if you use the default command line editor *vim*.
+**Note:** You can exit the log by typing "q", if you use the default command line editor *vim*.
 
 
 Synchronizing your local commits with a central git repository
 ====================================================================
 
-.. image:: img/git_push_pull_s.svg
-  :height: 500
-  :alt: git_push_pull
+<center><img src="img/git_push_pull_s.svg" width=500 ></center>
+
 
 
 Connecting a local repository to a central repository
 =======================================================
 
-  **Option 1:** Clone the repository to your computer:
+**Option 1:** Clone the repository to your computer:
 
-  .. code::
-
-    $ git clone https://github.com/geoscripting/preparatory-assignment-hettner
-
+```
+$ git clone https://github.com/geoscripting/preparatory-assignment-hettner
+```
+    
   **Option 2:** Create a local repository and connect it to a central repository:
 
-  .. code::
-
-    $ git init
-    $ git remote add origin https://github.com/hettner/my_empty_repo.git
+```
+$ git init
+$ git remote add origin https://github.com/hettner/my_empty_repo.git
+```
 
 
 Resources
