@@ -2,7 +2,7 @@
 
 The command line (also called command-line interface, command prompt, shell), is a text-based application for viewing, handling, and manipulating files on your computer.
 
-![cmd](https://heibox.uni-heidelberg.de/f/ae7bb21ec4554814a5a6/?dl=1)
+<center><img src="img/cmd.png" width=300 ></center>
 
 The general syntax of any command in the command line is: **command + [optional parameters] + [optional flags]**
 
