@@ -12,24 +12,23 @@ The general syntax of any command in the command line is: **command + [optional 
 
 **Note:** The commands, parameters and flags are always separated by whitespaces.
 
-**More important note:** Avoid file names containing whitespaces!
-
-Avoid file names with whitespaces because that might lead to problems when executing commands, e.g. 
+ 
+**More important note:** Avoid file names containing whitespaces, because that might lead to problems when executing commands, e.g. 
 
 `$ cd ./my folder` would be interpreted as a command with two parameters _./my_ and _folder_. 
 
-Setting quotation marks would solve the problem as well, but it's better to avoid whitespaces in file paths in the first place. 
+Setting quotation marks would solve the problem as well, but it's better to generally avoid whitespaces in file paths. 
 
-
-## Common commands
+## Commands
 
 The commands on Windows and Unix (Max OS, Linux) systems are a bit different. If you want to use the Unix commands on Windows, use the PowerShell or the GitBash. 
 
-|     Windows command    	|     Mac OS / Linux command    	|     Description    	|     Example    	|
+
+|     Windows command    	|     Mac OS / Linux command  |     Description  |     Example   |
 |-	|-	|-	|-	|
-|     exit    	|     exit    	|     close the window    	|     exit    	|
-|     cd    	|     cd    	|     change directory,     When changing hard drives   (C:\ to   M:\) execute   M:\ afterwards    	|     cd M:\Documents    	|
-|     cd    	|     pwd    	|     print   working   directory    	|     cd     	|
+|     exit    	|     exit    	|     close the window   |     exit   |
+|     cd    	|     cd    	|     change directory,     When changing hard drives   (C:\ to   M:\) execute   M:\ afterwards    	|     cd M:\Documents |
+|     cd    	|     pwd    	|     print   working   directory  |     cd    |
 |     dir    	|     ls    	|     list directories/files    	|     dir    	|
 |     copy    	|     cp    	|     copy file    	|     copy c:\test\test.txt c:\windows\test.txt    	|
 |     move    	|     mv    	|     move file    	|     move c:\test\test.txt   c:\windows\test.txt    	|
