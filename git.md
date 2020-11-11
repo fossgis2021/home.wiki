@@ -102,7 +102,10 @@ In order to work on the files in the repository and to add new ones, you need to
 $ git clone https://github.com/hettner/A1_TopographicWetnessIndex
 ```
 
-<p align="center"><iframe width="600" height="300" src="https://www.youtube.com/embed/yfFbOUnbE1Y" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=yfFbOUnbE1Y
+" target="_blank"><img src="http://img.youtube.com/vi/yfFbOUnbE1Y/0.jpg" 
+alt="git_commit" width="400" height="300" border="10" /></a>
+
 
 
 ### 2. Synchronizing your changes with GitHub
@@ -117,7 +120,7 @@ When you create or edit files, you can track these changes and synchronise them 
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=kVCLIPHfPDo
 " target="_blank"><img src="http://img.youtube.com/vi/kVCLIPHfPDo/0.jpg" 
-alt="git_commit" width="240" height="180" border="10" /></a>
+alt="git_commit" width="400" height="300" border="10" /></a>
 
 
 ## Resources
