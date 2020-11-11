@@ -27,16 +27,17 @@ Briefly summarize some general information sources as well as the background and
 
 
 #### QGIS
-Homepage: [qgis.org](https://qgis.org/en/site/)
-Documentation: [documentation](https://www.qgis.org/en/docs/index.html)
-Source code: [github](https://github.com/qgis/QGIS)
-Background: QGIS = freies Open-Source-Geographisches-Informationssystem
+Homepage: [qgis.org](https://qgis.org/en/site/)  
+Documentation: [documentation](https://www.qgis.org/en/docs/index.html)  
+Source code: [github](https://github.com/qgis/QGIS)  
+Background: QGIS = freies Open-Source-Geographisches-Informationssystem  
 
 
 #### GRASS GIS
-Homepage: https://grass.osgeo.org/
-Documentation: https://grasswiki.osgeo.org/wiki/GRASS-Wiki
-Source code: https://github.com/OSGeo/grass
+Homepage: https://grass.osgeo.org/  
+Documentation: https://grasswiki.osgeo.org/wiki/GRASS-Wiki  
+Source code: https://github.com/OSGeo/grass  
+
 Background:
 * Geographic Resources Analysis Support System
 * Mehrere US-amerikanischer Regierungsbehörden
@@ -44,19 +45,17 @@ Background:
 
 
 #### SAGA GIS
-Homepage: http://www.saga-gis.org/en/index.html
-Documentation: https://sourceforge.net/p/saga-gis/wiki/Home/
-Source code: https://github.com/saga-gis/saga-gis
+Homepage: http://www.saga-gis.org/en/index.html  
+Documentation: https://sourceforge.net/p/saga-gis/wiki/Home/  
+Source code: https://github.com/saga-gis/saga-gis  
 Background: 
 1. System for Automated Geoscientific Analyses
 2. small team of researchers from the Dept. of Physical Geography, Göttingen - Most past and current SAGA developments come from the team around J. Böhner and O. Conrad
 3. research focus was the analysis of raster data (DEM), e.g. to predict soil properties, terrain controlled process dynamics as well as climate parameters. Because there was no really satisfying development platform available at that time, SAGA has been created.
 
-
-
 #### gvSIG
-Homepage:[gvsig.com/en](http://www.gvsig.com/en)
-Documentation:
-Source code:
+Homepage:[gvsig.com/en](http://www.gvsig.com/en)  
+Documentation:  
+Source code:  
 Background: Working in a variety of formats 
 easily extentible 
