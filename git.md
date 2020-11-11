@@ -115,7 +115,9 @@ When you create or edit files, you can track these changes and synchronise them 
   $ git push origin master
 ```
 
-[![video_git_commit]()](http://www.youtube.com/watch?v=kVCLIPHfPDo)
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=kVCLIPHfPDo
+" target="_blank"><img src="http://img.youtube.com/vi/kVCLIPHfPDo/0.jpg" 
+alt="git_commit" width="240" height="180" border="10" /></a>
 
 
 ## Resources
