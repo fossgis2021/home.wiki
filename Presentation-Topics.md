@@ -1,5 +1,7 @@
 ## Topics
 
+These are some rough ideas on potential presentatin topics. They need to be further specified. We'll talk about it in one of the next sessions. 
+
 * Vector calculation: buffer, etc. (topology)
 * Raster calculation: reclassification, map algebra
 * Raster multi-criteria analysis: Basic concept and weighting.
