@@ -115,8 +115,7 @@ When you create or edit files, you can track these changes and synchronise them 
   $ git push origin master
 ```
 
-<p align="center"><iframe width="600" height="300" src="https://www.youtube.com/embed/kVCLIPHfPDo" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-
+[![video_git_commit]()](http://www.youtube.com/watch?v=kVCLIPHfPDo)
 
 
 ## Resources
