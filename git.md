@@ -117,7 +117,7 @@ When you create or edit files, you can track these changes and synchronise them 
 ```
   $ git add answer_question_1.txt
   $ git commit -m "added answer_question_1.txt"
-  $ git push
+  $ git push origin main
 ```
 
 Click on the image below to watch the video tutorial. 
