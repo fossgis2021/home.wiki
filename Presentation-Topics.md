@@ -12,7 +12,7 @@ These are some rough ideas on potential presentatin topics. They need to be furt
 
 ### More specific topics
 
-|Topic|Presentation|
+|Topic|Presentation e.g.|
 |-----|------------|
 |Accessability analysis of urban green spaces in Heidelberg or Dresden (part of [meinGrün](https://www.geog.uni-heidelberg.de/gis/meingruen.html) project) | Isochrones/Network analysis |
 |Searching suitable locations for COVID-19 vaccination stations (e.g. [ESRI: COVID-19 Vaccine Distribution Resources](https://coronavirus-disasterresponse.hub.arcgis.com/pages/vaccine)) | Multi-criteria analysis|
