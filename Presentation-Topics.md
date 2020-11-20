@@ -2,8 +2,6 @@
 
 These are some rough ideas on potential presentatin topics. They need to be further specified. We'll talk about it in one of the next sessions. 
 
-* Vector calculation: buffer, etc. (topology)
-* Raster calculation: reclassification, map algebra
 * Raster multi-criteria analysis: Basic concept and weighting.
 * Interpolation
 * Network Analysis: routing, isochrones
@@ -12,4 +10,12 @@ These are some rough ideas on potential presentatin topics. They need to be furt
 * 3D-Data processing or visualization
 * Multi-Temporal data processing / visualization
 
+More specific topics
+
+|Topic|Presentation|
+|-----|------------|
+|Accessability analysis of urban green spaces in Heidelberg or Dresden (part of [meinGrün](https://www.geog.uni-heidelberg.de/gis/meingruen.html) project) | Isochrones/Network analysis |
+|Searching suitable locations for COVID-19 vaccination stations (e.g. [ESRI: COVID-19 Vaccine Distribution Resources](https://coronavirus-disasterresponse.hub.arcgis.com/pages/vaccine)) | Weighted overlay analysis|
+|Find pleasant hiking trails: Find nice hiking trails which provide nice views of Points-of-Interest, landscapes, etc. + maybe include proximity to restaurants  | Visibility analysis |
+|How do land cover changes (e.g. forst loss) influence flood probability | Hydrological modelling |
 
