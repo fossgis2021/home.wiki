@@ -1,5 +1,12 @@
 # Open Data Sources
 
+* https://datacatalog.worldbank.org
+* https://data.europa.eu/euodp/en/home
+* https://www.dkrz.de
+* https://www.programmableweb.com/category/open-data/api
+* Google Data Search Engine
+* https://www.europeandataportal.eu
+
 ## Digital Elevation Models 
 
 * [OpenDEM](https://www.opendem.info/)
