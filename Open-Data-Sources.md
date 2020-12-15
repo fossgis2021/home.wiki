@@ -11,3 +11,8 @@
 
 * [OpenDEM](https://www.opendem.info/)
 * [30-Meter SRTM Tile Downloader](https://dwtkns.com/srtm30m/)
+
+## Ciitzen Science
+
+https://docs.opensensemap.org/
+luftdaten.info/
